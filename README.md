@@ -1,0 +1,50 @@
+# study-challenges
+
+> **Training repository.** Short coding challenges I solve to practice fundamentals and learn new tools. This is study code, not a product.
+
+## What this is
+
+A place to train on purpose instead of only building projects. Each challenge is a small, focused exercise with a clear goal, and every solution is written by me, by hand.
+
+The goal is simple: **get better at programming logic, state and testing**, and go from the basics into more advanced JavaScript, TypeScript, Next.js, Java and Python.
+
+## Who does what
+
+| | Role |
+|---|---|
+| **Me (Rody)** | Solve each challenge on my own, push the solution, fix what the review points out. |
+| **Claude (AI tutor)** | Picks the next challenge based on my level, writes the prompt, and reviews my solution. **Claude does not write the solutions.** |
+
+The AI is used as a teacher, not as a code generator. If a solution in this repo exists, I wrote it.
+
+## How a challenge works
+
+1. A folder is created with a `README.md`: the prompt, the rules and a "done when" checklist.
+2. I write my code in the `solution/` folder inside it.
+3. I commit with a message like `javascript/01: solve cart total`.
+4. The solution gets reviewed. Fixes go in a new commit, so the history shows the improvement.
+
+**Rhythm:** one challenge every other day, 20 to 40 minutes each.
+**Levels:** 🟢 light · 🟡 medium · 🔴 hard. Everything starts at 🟢.
+
+## Tracks
+
+| Folder | Topic | Status |
+|---|---|---|
+| [`javascript/`](javascript) | Plain JS: functions, arrays, objects, strings | 🟢 In progress |
+| [`typescript/`](typescript) | Types, unions, generics | Next |
+| [`nextjs/`](nextjs) | App Router basics: routes, layouts, server vs client | Next |
+| [`java/`](java) | OOP, exceptions, collections, then Spring Boot | Planned |
+| [`python/`](python) | Basics, then small scripts | Planned |
+
+## Challenges
+
+| # | Challenge | Track | Level | Status |
+|---|---|---|---|---|
+| 01 | [Cart total](javascript/01-cart-total) | JavaScript | 🟢 | To do |
+
+## Running
+
+- **JavaScript / TypeScript:** `bun run solution/index.js` (or `index.ts`) inside the challenge folder.
+- **Next.js:** each Next challenge has its own setup steps in its README.
+- **Java:** `javac *.java && java Main` inside `solution/`.
