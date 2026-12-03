@@ -41,7 +41,8 @@ The AI is used as a teacher, not as a code generator. If a solution in this repo
 
 | # | Challenge | Track | Level | Status |
 |---|---|---|---|---|
-| 01 | [Cart total](javascript/01-cart-total) | JavaScript | 🟢 | To do |
+| 01 | [Cart total](javascript/01-cart-total) | JavaScript | 🟢 | In review |
+| 02 | [Class report](javascript/02-class-report) | JavaScript | 🟢 | To do |
 
 ## Running
 
