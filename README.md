@@ -4,7 +4,7 @@
 
 ## What this is
 
-A place to train on purpose instead of only building projects. Each challenge is a small, focused exercise with a clear goal, and every solution is written by me, by hand.
+A place to train on purpose instead of only building projects. It covers code **and** the engineering around it: documentation, folder structure and data modeling. Each challenge is a small, focused exercise with a clear goal, and every solution is written by me, by hand.
 
 The goal is simple: **get better at programming logic, state and testing**, and go from the basics into more advanced JavaScript, TypeScript, Next.js, Java and Python.
 
@@ -36,6 +36,9 @@ The AI is used as a teacher, not as a code generator. If a solution in this repo
 | [`nextjs/`](nextjs) | App Router basics: routes, layouts, server vs client | Next |
 | [`java/`](java) | OOP, exceptions, collections, then Spring Boot | Planned |
 | [`python/`](python) | Basics, then small scripts | Planned |
+| [`docs/`](docs) | READMEs, comments, ADRs, commit messages | 🟢 In progress |
+| [`structure/`](structure) | Folders, naming, `.gitignore` | 🟢 In progress |
+| [`data-modeling/`](data-modeling) | Entities, fields, types, relationships | 🟢 In progress |
 
 ## Challenges
 
@@ -43,9 +46,13 @@ The AI is used as a teacher, not as a code generator. If a solution in this repo
 |---|---|---|---|---|
 | 01 | [Cart total](javascript/01-cart-total) | JavaScript | 🟢 | In review |
 | 02 | [Class report](javascript/02-class-report) | JavaScript | 🟢 | To do |
+| 01 | [README rewrite](docs/01-readme-rewrite) | Docs | 🟢 | To do |
+| 01 | [Organize the mess](structure/01-organize-the-mess) | Structure | 🟢 | To do |
+| 01 | [Coffee shop orders](data-modeling/01-coffee-shop-orders) | Data modeling | 🟢 | To do |
 
 ## Running
 
 - **JavaScript / TypeScript:** `bun run solution/index.js` (or `index.ts`) inside the challenge folder.
 - **Next.js:** each Next challenge has its own setup steps in its README.
 - **Java:** `javac *.java && java Main` inside `solution/`.
+- **Docs, structure, data modeling:** the answer is a Markdown file in `solution/`. Nothing to run.
