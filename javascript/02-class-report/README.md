@@ -27,8 +27,8 @@ const students = [
    `average([8, 7.5, 9])` → `8.166...`
 2. **`status(avg)`**: receives an average and returns a string with 3 possible results:
    - **6 or more**: approved
-   - **5 or more** (and less than 6): final exam
-   - **less than 5**: failed
+   - **more than 5** (and less than 6): final exam
+   - **5 or less**: failed
 
    The labels can be in Portuguese or English, as long as all three use the same language.
 3. Print one line per student with the name, the average and the status:

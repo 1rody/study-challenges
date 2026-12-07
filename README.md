@@ -45,7 +45,7 @@ The AI is used as a teacher, not as a code generator. If a solution in this repo
 | # | Challenge | Track | Level | Status |
 |---|---|---|---|---|
 | 01 | [Cart total](javascript/01-cart-total) | JavaScript | 🟢 | In review |
-| 02 | [Class report](javascript/02-class-report) | JavaScript | 🟢 | In review |
+| 02 | [Class report](javascript/02-class-report) | JavaScript | 🟢 | ✅ Done |
 | 03 | [Product search](javascript/03-product-search) | JavaScript | 🟢 | To do |
 | 01 | [README rewrite](docs/01-readme-rewrite) | Docs | 🟢 | To do |
 | 01 | [Organize the mess](structure/01-organize-the-mess) | Structure | 🟢 | To do |
