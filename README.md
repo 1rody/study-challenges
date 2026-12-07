@@ -19,7 +19,7 @@ The AI is used as a teacher, not as a code generator. If a solution in this repo
 
 ## How a challenge works
 
-1. A folder is created with a `README.md`: the prompt, the rules and a "done when" checklist.
+1. A folder is created with a `README.md`: the prompt, a **Toolbox** with the language features to use (each with a small example), the rules and a "done when" checklist.
 2. I write my code in the `solution/` folder inside it.
 3. I commit with a message like `javascript/01: solve cart total`.
 4. The solution gets reviewed. Fixes go in a new commit, so the history shows the improvement.
@@ -45,7 +45,8 @@ The AI is used as a teacher, not as a code generator. If a solution in this repo
 | # | Challenge | Track | Level | Status |
 |---|---|---|---|---|
 | 01 | [Cart total](javascript/01-cart-total) | JavaScript | 🟢 | In review |
-| 02 | [Class report](javascript/02-class-report) | JavaScript | 🟢 | To do |
+| 02 | [Class report](javascript/02-class-report) | JavaScript | 🟢 | In review |
+| 03 | [Product search](javascript/03-product-search) | JavaScript | 🟢 | To do |
 | 01 | [README rewrite](docs/01-readme-rewrite) | Docs | 🟢 | To do |
 | 01 | [Organize the mess](structure/01-organize-the-mess) | Structure | 🟢 | To do |
 | 01 | [Coffee shop orders](data-modeling/01-coffee-shop-orders) | Data modeling | 🟢 | To do |
