@@ -54,4 +54,4 @@ Best student: Ana
 
 ## Bonus
 
-Print how many students are in each status: `Approved: 1 | Recovery: 1 | Failed: 1`.
+Print how many students are in each status: `Approved: 1 | Recovery: 1 | `Failed: 1`.
