@@ -6,8 +6,9 @@ const students = [
 
 function average(grades) {
     const sum = grades.reduce((acc, grade) => acc + grade, 0);
-    const avg = sum / grades.length;
-
+    return sum / grades.length;
+}
+function status(avg) {
     if (avg >= 6) {
         return "Aprovado";
     } else {
@@ -16,7 +17,8 @@ function average(grades) {
 }
 function studentReport(student) {
     const avg = average(student.grades);
-    return `${student.name}: ${avg.toFixed(2)}`;
+    const studentStatus = status(avg);
+    return `${student.name}: ${avg.toFixed(2)} - ${studentStatus}`;
 }
 
 //for que pega studentof students usando name
