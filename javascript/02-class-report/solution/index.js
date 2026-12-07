@@ -11,6 +11,8 @@ function average(grades) {
 function status(avg) {
     if (avg >= 6) {
         return "Aprovado";
+    } else if ((avg > 5 && avg < 6)) {
+        return "Prova final";
     } else {
         return "Reprovado";
     }
