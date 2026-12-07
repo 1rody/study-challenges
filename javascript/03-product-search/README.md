@@ -117,7 +117,7 @@ At the end, print the result of each one with `console.log`.
 
 ## Done when
 
-- [ ] `searchByName(products, "o")` returns 4 products (check which ones)
+- [ ] `searchByName(products, "o")` returns 5 products (check which ones)
 - [ ] `findById(products, 99)` returns `"Product not found"`
 - [ ] After `cheapestFirst`, `products[0]` is still the Espresso
 - [ ] `bun run solution/index.js` runs with no red errors
