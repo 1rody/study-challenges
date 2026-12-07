@@ -25,25 +25,25 @@ const students = [
 
 1. **`average(grades)`**: receives an array of numbers and returns the average.
    `average([8, 7.5, 9])` → `8.166...`
-2. **`status(avg)`**: receives an average and returns a string:
-   - `"Approved"` if it is **7 or more**
-   - `"Recovery"` if it is **5 or more** (and less than 7)
-   - `"Failed"` if it is **less than 5**
-3. **`bestStudent(students)`**: returns the **name** of the student with the highest average.
-4. Print the report:
+2. **`status(avg)`**: receives an average and returns a string with 3 possible results:
+   - **6 or more**: approved
+   - **5 or more** (and less than 6): final exam
+   - **less than 5**: failed
+
+   The labels can be in Portuguese or English, as long as all three use the same language.
+3. Print one line per student with the name, the average and the status:
 
 ```
-Ana   | average 8.2 | Approved
-Beto  | average 5.2 | Recovery
-Caio  | average 3.0 | Failed
-Best student: Ana
+Ana: 8.17 - Aprovado
+Beto: 5.17 - Prova final
+Caio: 3.00 - Reprovado
 ```
 
 ## Rules
 
 - Each task is its own function.
 - `status` uses `if / else if / else`. Think about the **order** of the checks.
-- Show the average with **one decimal place**. Look up `toFixed`.
+- Show the average with a fixed number of decimal places. Look up `toFixed`.
 - Do not change the `students` array.
 
 ## Done when
